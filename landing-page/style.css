@@ -12,21 +12,16 @@ body{
 
 header{
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
-  padding: 25px 40px;
+  padding: 20px 30px;
   background-color: lightgrey;
-}
-
-.name{
-  font-size: 18px;
-  font-weight: bold;
-  color:black;
 }
 
 nav{
   display: flex;
   gap: 40px;
+  margin-right: 45px;
 }
 
 nav a{
@@ -41,7 +36,7 @@ nav a:hover{
 }
 
 .intro{
-  padding: 50px 40px;
+  padding: 40px 80px;
   border-bottom: 1px solid black;
 }
 
@@ -58,15 +53,15 @@ h1{
 }
 
 .intro-text{
-  margin-top: 30px;
-  font-size: 16px;
+  margin-top: 20px;
+  font-size: 20px;
 }
 
 main{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 80px;
-  padding: 40px;
+  gap: 50px;
+  padding: 70px;
 }
 
 .project{
@@ -84,6 +79,9 @@ main{
   width: 100%;
   height: 250px;
   background-color: lightgrey;
+  padding: 15px;
+  box-sizing: border-box;
+  object-fit: contain;
 }
 
 .project a{
@@ -106,7 +104,7 @@ main{
 }
 
 #about{
-  padding: 60px 40px;
+  padding: 40px 80px;
   border-top: 1px solid black;
 }
 
