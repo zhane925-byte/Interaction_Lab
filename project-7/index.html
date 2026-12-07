@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="vending-machine">
+
+        <div class="header">
+            <h1>SOUND VENDING MACHINE</h1>
+            <p>Project 7: An Instrument</p>
+        </div>
+
+        <div class="drinks">
+            <button class="drink" id="pop">POP</button>
+            <button class="drink" id="fizz">FIZZ</button>
+            <button class="drink" id="bubble">BUBBLE</button>
+            <button class="drink" id="ding">DING</button>
+            <button class="drink" id="drop">DROP</button>
+            <button class="drink" id="crush">CRUSH</button>
+            <button class="drink" id="splash">SPLASH</button>
+            <button class="drink" id="ice">ICE</button>
+        </div>
+
+        <div class="display">
+            <p id="message">Select your sound</p>
+        </div>
+
+        <div class="outlet">
+            <div id="selected-drink"></div>
+        </div>
+
+        <div class="legs">
+            <div class="leg"></div>
+            <div class="leg"></div>
+        </div>
+
+    </div>
+
+    <script>
+        // The page
+        var machine = document.querySelector(".vending-machine");
+        var message = document.querySelector("#message");
+        var selectedDrink = document.querySelector("#selected-drink");
+
+        var popButton = document.querySelector("#pop");
+        var fizzButton = document.querySelector("#fizz");
+        var bubbleButton = document.querySelector("#bubble");
+        var dingButton = document.querySelector("#ding");
+        var dropButton = document.querySelector("#drop");
+        var crushButton = document.querySelector("#crush");
+        var splashButton = document.querySelector("#splash");
+        var iceButton = document.querySelector("#ice");
+        
+        // Sounds
+        var popSound = new Audio("sounds/CanOpening.mp3");
+        var fizzSound = new Audio("sounds/SodaFizzing.mp3");
+        var bubbleSound = new Audio("sounds/Bubble.mp3");
+        var dingSound = new Audio("sounds/Ding.mp3");
+        var dropSound = new Audio("sounds/canfall.mp3");
+        var crushSound = new Audio("sounds/CrushedCan.mp3");
+        var splashSound = new Audio("sounds/WaterSplash.mp3");
+        var iceSound = new Audio("sounds/ice.mp3");
+
+        // listeners
+        popButton.addEventListener("click", function () {
+            popSound.currentTime = 0;
+            popSound.play();
+            message.textContent = "Now Playing POP";
+            popButton.style.backgroundColor = "hotpink";
+            selectedDrink.textContent = "POP";
+            selectedDrink.style.backgroundColor = "hotpink";
+        });
+
+        popButton.addEventListener("mouseleave", function () {
+            popButton.style.backgroundColor = "white";
+        });
+
+        fizzButton.addEventListener("click", function () {
+            fizzSound.currentTime = 0;
+            fizzSound.play();
+            message.textContent = "Now Playing FIZZ";
+            fizzButton.style.backgroundColor = "yellow";
+            selectedDrink.textContent = "FIZZ";
+            selectedDrink.style.backgroundColor = "yellow";
+        });
+        
+        fizzButton.addEventListener("mouseleave", function () {
+            fizzButton.style.backgroundColor = "white";
+        });
+
+        bubbleButton.addEventListener("click", function () {
+            bubbleSound.currentTime = 0;
+            bubbleSound.play();
+            message.textContent = "Now Playing BUBBLE";
+            bubbleButton.style.backgroundColor = "skyblue";
+            selectedDrink.textContent = "BUBBLE";
+            selectedDrink.style.backgroundColor = "skyblue";
+        });
+
+        bubbleButton.addEventListener("mouseleave", function () {
+            bubbleButton.style.backgroundColor = "white";
+        });
+
+        dingButton.addEventListener("click", function () {
+            dingSound.currentTime = 0;
+            dingSound.play();
+            message.textContent = "Now Playing DING";
+            dingButton.style.backgroundColor = "mediumpurple";
+            selectedDrink.textContent = "DING";
+            selectedDrink.style.backgroundColor = "mediumpurple";
+        });
+
+        dingButton.addEventListener("mouseleave", function () {
+            dingButton.style.backgroundColor = "white";
+        });
+
+        dropButton.addEventListener("click", function () {
+            dropSound.currentTime = 0;
+            dropSound.play();
+            message.textContent = "Now Playing DROP";
+            dropButton.style.backgroundColor = "lightgreen";
+            selectedDrink.textContent = "DROP";
+            selectedDrink.style.backgroundColor = "lightgreen";
+        });
+
+        dropButton.addEventListener("mouseleave", function () {
+            dropButton.style.backgroundColor = "white";
+        });
+
+
+        crushButton.addEventListener("click", function () {
+            crushSound.currentTime = 0;
+            crushSound.play();
+            message.textContent = "Now Playing CRUSH";
+            crushButton.style.backgroundColor = "orange";
+            selectedDrink.textContent = "CRUSH";
+            selectedDrink.style.backgroundColor = "orange";
+        });
+
+        crushButton.addEventListener("mouseleave", function () {
+            crushButton.style.backgroundColor = "white";
+        });
+
+        splashButton.addEventListener("click", function () {
+            splashSound.currentTime = 0;
+            splashSound.play();
+            message.textContent = "Now Playing SPLASH";
+            splashButton.style.backgroundColor = "turquoise";
+            selectedDrink.textContent = "SPLASH";
+            selectedDrink.style.backgroundColor = "turquoise";
+        });
+
+        splashButton.addEventListener("mouseleave", function () {
+            splashButton.style.backgroundColor = "white";
+        });
+
+        iceButton.addEventListener("click", function () {
+            iceSound.currentTime = 0;
+            iceSound.play();
+            message.textContent = "Now Playing ICE";
+            iceButton.style.backgroundColor = "lightblue";
+            selectedDrink.textContent = "ICE";
+            selectedDrink.style.backgroundColor = "lightblue";
+        });
+
+        iceButton.addEventListener("mouseleave", function () {
+            iceButton.style.backgroundColor = "white";
+        });
+
+    </script>
+
+
+</body>
+</html>
