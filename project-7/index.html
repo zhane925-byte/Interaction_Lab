@@ -15,7 +15,7 @@
         </div>
 
         <div class="drinks">
-            <button class="drink" id="pop">POP</button>
+            <button class="drink" id="uncap">UNCAP</button>
             <button class="drink" id="fizz">FIZZ</button>
             <button class="drink" id="bubble">BUBBLE</button>
             <button class="drink" id="ding">DING</button>
@@ -46,7 +46,7 @@
         var message = document.querySelector("#message");
         var selectedDrink = document.querySelector("#selected-drink");
 
-        var popButton = document.querySelector("#pop");
+        var uncapButton = document.querySelector("#uncap");
         var fizzButton = document.querySelector("#fizz");
         var bubbleButton = document.querySelector("#bubble");
         var dingButton = document.querySelector("#ding");
@@ -56,7 +56,7 @@
         var iceButton = document.querySelector("#ice");
         
         // Sounds
-        var popSound = new Audio("sounds/CanOpening.mp3");
+        var uncapSound = new Audio("sounds/CanOpening.mp3");
         var fizzSound = new Audio("sounds/SodaFizzing.mp3");
         var bubbleSound = new Audio("sounds/Bubble.mp3");
         var dingSound = new Audio("sounds/Ding.mp3");
@@ -66,17 +66,17 @@
         var iceSound = new Audio("sounds/ice.mp3");
 
         // listeners
-        popButton.addEventListener("click", function () {
-            popSound.currentTime = 0;
-            popSound.play();
-            message.textContent = "Now Playing POP";
-            popButton.style.backgroundColor = "hotpink";
-            selectedDrink.textContent = "POP";
+        uncapButton.addEventListener("click", function () {
+            uncapSound.currentTime = 0;
+            uncapSound.play();
+            message.textContent = "Now Playing UNCAP";
+            uncapButton.style.backgroundColor = "hotpink";
+            selectedDrink.textContent = "UNCAP";
             selectedDrink.style.backgroundColor = "hotpink";
         });
 
-        popButton.addEventListener("mouseleave", function () {
-            popButton.style.backgroundColor = "white";
+        uncapButton.addEventListener("mouseleave", function () {
+            uncapButton.style.backgroundColor = "white";
         });
 
         fizzButton.addEventListener("click", function () {
